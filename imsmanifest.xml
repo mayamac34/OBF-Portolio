@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_604tCFA91Vp" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">OBF Services Roles and Responsibilities</langstring>
+        </title>
+        <description>
+          <langstring xml:lang="x-none">In this course, you’ll explore the Outcome-Based Framework (OBF) and the critical role Services teams play in driving customer success. We’ll walk through each stage of the framework—diagnosis, agreement, delivery, and verification—and show how Services roles, including TAMs, collaborate with CSMs and Sales to translate customer needs into measurable outcomes. You’ll also learn how Gainsight tools, structured handoffs, and outcome tracking ensure alignment, value realization, and long-term impact for our customers.</langstring>
+        </description>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="OBF_Services_Roles_and_Responsibilities_ORG">
+    <organization identifier="OBF_Services_Roles_and_Responsibilities_ORG">
+      <title>OBF Services Roles and Responsibilities</title>
+      <item identifier="Untitled1_SCO" isvisible="true" identifierref="__604tCFA91Vp_RES">
+        <title>OBF Services Roles and Responsibilities</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__604tCFA91Vp_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="story_content/video_6UpDnRx7dQ9_22_48_1280x720.mp4" />
+      <file href="mobile/poster_6dboVvErk7A_video_6UpDnRx7dQ9_22_48_1280x720.jpg" />
+      <file href="mobile/6DCdf0YBfAC.png" />
+      <file href="mobile/5qLCCosSxI9.png" />
+      <file href="story_content/6bsmnCmJuSZ_44100_48_0.mp3" />
+      <file href="mobile/5l5Qh12QGso.png" />
+      <file href="story_content/5n80tW3SFu2_44100_48_0.mp3" />
+      <file href="mobile/5y9YwZH9qwR_M_1576_1576.png" />
+      <file href="mobile/6U6t8HUKFjn.png" />
+      <file href="mobile/5nfyCMHb5IM.png" />
+      <file href="mobile/5oMYsHEvzty.png" />
+      <file href="mobile/6lOIjHtnhvY.png" />
+      <file href="mobile/6q8AGxmT1xr.png" />
+      <file href="mobile/6H8Pqr63xMJ.png" />
+      <file href="mobile/5oLI7Qmpl18.png" />
+      <file href="mobile/5hzuRN1mqeL.png" />
+      <file href="mobile/5y9YwZH9qwR_M_1578_1578.png" />
+      <file href="mobile/6TvKFjA4fuu.png" />
+      <file href="mobile/5k49aaHy1X3.png" />
+      <file href="mobile/5gnf0N4JjCc.png" />
+      <file href="mobile/6bcUQwqcJ95.png" />
+      <file href="mobile/5ysKI0Qbhp0.png" />
+      <file href="mobile/6dAz4R6dW0Y.png" />
+      <file href="mobile/6jCyQko64gb.png" />
+      <file href="mobile/5eIFObgSuEY.png" />
+      <file href="mobile/6694HBRciBz.png" />
+      <file href="mobile/6kQnZvYGN75.png" />
+      <file href="mobile/6dSPXXRCET8.png" />
+      <file href="mobile/6NRJ6JtwLD7.png" />
+      <file href="story_content/video_6AGLjoi3zgn_22_48_1052x520.mp4" />
+      <file href="mobile/poster_6On1EH2P5T3_video_6AGLjoi3zgn_22_48_1052x520.jpg" />
+      <file href="story_content/6KeR7LWbOrX_44100_48_0.mp3" />
+      <file href="mobile/6Pw2KsaC17s_80.jpg" />
+      <file href="mobile/6cG8f6ssQHT.png" />
+      <file href="meta.xml" />
+      <file href="story_content/5iEZwRacKxU.jpg" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="mobile/Shape5nCeMyq7uwI.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5pZlxF99FDC.js" />
+      <file href="html5/data/js/5ZvPqD9JcFs.js" />
+      <file href="html5/data/js/61eDq9737M2.js" />
+      <file href="html5/data/js/6ANRuyybk67.js" />
+      <file href="html5/data/js/6BwI64Gn5LK.js" />
+      <file href="html5/data/js/6hzcpBK0x6I.js" />
+      <file href="html5/data/js/6kwMKlR5mVY.js" />
+      <file href="html5/data/js/6Mb5KHRsBDV.js" />
+      <file href="html5/data/js/6P8ADoyMQob.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
